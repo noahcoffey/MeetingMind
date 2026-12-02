@@ -97,7 +97,11 @@
   },
   "pnpm": {
     "overrides": {
-      "cross-spawn": "^7.1.0"
+      "cross-spawn": "^7.1.0",
+      "tar": "^8.0.2"
     }
+  },
+  "overrides": {
+    "tar": "^8.0.2"
   }
 }
